@@ -13,9 +13,6 @@
   header h1 { font-size:2.4rem; letter-spacing:.5px; }
   header h1 span { color:#8fd0a8; }
   header p.tag { font-size:1.15rem; margin-top:10px; color:#dbe7f0; }
-  nav { background:#0f2438; text-align:center; padding:10px 20px; font-family:Arial, sans-serif; }
-  nav a { color:#8fd0a8; text-decoration:none; font-weight:bold; margin:0 12px; }
-  nav a:hover { text-decoration:underline; }
   .cta { display:inline-block; margin-top:22px; background:var(--green); color:#fff; padding:14px 30px; border-radius:6px; text-decoration:none; font-size:1.15rem; font-family:Arial, sans-serif; font-weight:bold; }
   .cta:hover { background:#256b43; }
   .cta.secondary { background:#fff; color:var(--navy); margin-left:10px; }
@@ -37,7 +34,6 @@
   .card h3 { color:var(--navy); font-size:1.1rem; margin-bottom:6px; font-family:Arial, sans-serif; }
   .card .price { font-size:1.35rem; color:var(--green); font-weight:bold; font-family:Arial, sans-serif; }
   .steps li { margin-bottom:6px; }
-  main a { color:var(--green); font-weight:bold; }
   footer { background:var(--navy); color:#dbe7f0; text-align:center; padding:30px 20px; margin-top:20px; }
   footer a { color:#8fd0a8; text-decoration:none; font-weight:bold; }
   footer .phone { font-size:1.4rem; font-family:Arial, sans-serif; }
@@ -50,7 +46,6 @@
   <a class="cta" href="tel:+17147186168">Call (714) 718-6168</a>
   <a class="cta secondary" href="#bid">Get a Free Bid</a>
 </header>
-<nav><a href="index.html">Home</a><a href="estate-cleanout-guide.html">Estate Cleanout Guide</a><a href="#bid">Get a Free Bid</a></nav>
 <div class="offer"><strong>New partner offer:</strong> 30% off your first cleanout — mention this page when you call.</div>
 <main>
   <h2>What we do</h2>
@@ -91,7 +86,7 @@
 
   <h2 id="bid">Get your free bid</h2>
   <p>Tell us about the job and we'll get back to you with next steps — or send photos of the home to <strong>(714) 718-6168</strong> and we'll put together a firm bid. First-time customers get <strong>30% off</strong>.</p>
-  <form class="bid" action="https://formsubmit.co/estatecleanoutoc@gmail.com" method="POST">
+  <form class="bid" action="https://formsubmit.co/estatecleanoutoc@gmail.com" method="POST" enctype="multipart/form-data">
     <input type="hidden" name="_subject" value="New bid request — Estate Cleanout OC website">
     <input type="hidden" name="_template" value="table">
     <input type="hidden" name="_next" value="https://estatecleanoutoc.github.io/#thanks">
@@ -112,6 +107,8 @@
     <input id="f-city" type="text" name="City">
     <label for="f-details">Tell us about the job</label>
     <textarea id="f-details" name="Details" rows="4" placeholder="Home size, what's left in it, your timeline — anything that helps us bid it right."></textarea>
+    <label for="f-photos">Photos of the home (optional — helps us give you a firm price)</label>
+    <input id="f-photos" type="file" name="attachment" accept="image/*" multiple>
     <button type="submit">Request my free bid</button>
     <p class="fineprint">Goes straight to our inbox. Rather talk? Call or text (714) 718-6168 — you can text photos to that number too.</p>
   </form>
@@ -119,14 +116,10 @@
 
   <h2>Who we work with</h2>
   <p>Estate sale companies, liquidators, and realtors across Orange County. Whether you need a regular cleanout partner or a backup for the weekends your regular crew can't cover, save our number for your next close.</p>
-
-  <h2>Resources</h2>
-  <p>Wondering what happens once the sale is over? Read our <a href="estate-cleanout-guide.html">Estate Cleanout Guide</a> — what an estate cleanout is, what happens to leftover items, donations and haul-away, and why a deep clean matters before listing or moving in.</p>
 </main>
 <footer>
   <p class="phone"><a href="tel:+17147186168">(714) 718-6168</a></p>
   <p>Estate Cleanout OC · Anaheim, California — serving all of Orange County</p>
-  <p><a href="index.html">Home</a> · <a href="estate-cleanout-guide.html">Estate Cleanout Guide</a></p>
 </footer>
 </body>
 </html>
