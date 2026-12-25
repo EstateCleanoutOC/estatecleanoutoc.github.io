@@ -1,0 +1,21 @@
+# Estate Cleanout OC — robots.txt
+# All search and AI crawlers are welcome. We do NOT block AI crawlers
+# (GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot, etc.) — being cited
+# in AI answers is part of how customers find us.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://estatecleanoutoc.github.io/sitemap.xml
